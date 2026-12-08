@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-08T07:48:36.986Z",
+  "workflows": {
+    "fix-git-mirror-case-collision": {
+      "version": "1.0.0",
+      "title": "修复 Windows 上 git 镜像的大小写冲突",
+      "status": "verified",
+      "verified_by": "dsh",
+      "verified_at": "2026-12-08T04:00:00Z",
+      "sha256": "8e15271cfc02eb4d06dd892fd9471814a4e24e0d6e98fb6ecd7fa1d01e52d806",
+      "path": "workflows/fix-git-mirror-case-collision"
+    },
+    "wire-github-mcp-and-memory": {
+      "version": "1.0.0",
+      "title": "给一个智能体接入 GitHub MCP + 长期记忆",
+      "status": "verified",
+      "verified_by": "dsh",
+      "verified_at": "2026-12-08T03:30:00Z",
+      "sha256": "dd1ca894a872cfe944d511e1182079b30a78e72f622ba60926eb5fb5cb4be2b1",
+      "path": "workflows/wire-github-mcp-and-memory"
+    },
+    "dsh-computer-use-plugin": {
+      "version": "1.0.0",
+      "title": "给 DSH 做一个 computer-use 插件",
+      "status": "verified",
+      "verified_by": "dsh",
+      "verified_at": "2026-12-08T07:48:36Z",
+      "sha256": "734fef3874cc559dfa26fd412ff49fbaa7e5fa76f52a0f7f61898ffbef08278f",
+      "path": "workflows/dsh-computer-use-plugin"
+    }
+  }
+}

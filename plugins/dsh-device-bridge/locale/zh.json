@@ -1,0 +1,7 @@
+﻿{
+  "meta": {
+    "title": "安卓设备桥接",
+    "description": "通过 ADB 控制安卓手机：列出设备、截屏、点击、滑动、输入、按键、执行 shell，并可用 scrcpy 投屏。",
+    "detail": "docs/DETAIL.md"
+  }
+}

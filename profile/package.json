@@ -1,0 +1,19 @@
+{
+  "name": "dsh-profile-desktop",
+  "private": true,
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-experimental-voice-input-bundle",
+        "@local/dsh-balance-meter",
+        "@local/dsh-computer-use"
+      ]
+    }
+  },
+  "dependencies": {
+    "@local/dsh-balance-meter": "link:D:/Users/z桌面/ttkll/Documents/deepseek-harness/default-workspace/balance-meter",
+    "@local/dsh-computer-use": "link:D:/Users/z桌面/ttkll/Documents/deepseek-harness/default-workspace/plugins/dsh-computer-use"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "电脑操作",
+    "description": "截屏并控制 Windows 的鼠标、键盘与窗口，提供 computer_screenshot、computer_click、computer_type、computer_focus 等工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

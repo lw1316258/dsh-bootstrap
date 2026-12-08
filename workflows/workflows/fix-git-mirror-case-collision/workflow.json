@@ -1,0 +1,36 @@
+{
+  "id": "fix-git-mirror-case-collision",
+  "version": "1.0.0",
+  "title": "修复 Windows 上 git 镜像的大小写冲突",
+  "status": "verified",
+  "summary": "NTFS 大小写不敏感导致同名不同大小写的两套文件争用同一路径，git status 永久脏。通过按目录启用 NTFS 大小写敏感 + core.ignorecase=false 重建工作区解决。",
+  "applies_to": [
+    "windows",
+    "ntfs",
+    "git",
+    "linux-kernel-mirror"
+  ],
+  "steps_file": "WORKFLOW.md",
+  "sha256": "8e15271cfc02eb4d06dd892fd9471814a4e24e0d6e98fb6ecd7fa1d01e52d806",
+  "verified_by": "dsh",
+  "verified_at": "2026-12-08T04:00:00Z",
+  "verification": {
+    "commands": [
+      "git -C <repo> status --porcelain",
+      "fsutil file queryCaseSensitiveInfo <dir>",
+      "powershell -File Sync-LocalReference.ps1 -StatusOnly"
+    ],
+    "results": [
+      "修复前 13 处 M，修复后 0 处",
+      "fsutil 查询返回 enabled",
+      "同步脚本 status=ready, dirtyCount=0"
+    ]
+  },
+  "provenance": {
+    "source": "本机实际修复过程（torvalds/linux 浅克隆镜像，HEAD ebb7a8dc1）",
+    "license": "本工作流文本为自建，可自由复用"
+  },
+  "risk": "medium",
+  "notes": "fsutil 需要管理员；启用仅影响指定目录，可用 disable 撤回",
+  "saved_at": "2026-12-08T05:44:19.522Z"
+}

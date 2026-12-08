@@ -1,0 +1,6 @@
+- insert:
+    - id: computer-use
+      name: '@local/dsh-computer-use'
+      config:
+        enabled: true
+        actionTimeoutMs: 20000

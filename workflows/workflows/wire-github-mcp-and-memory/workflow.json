@@ -1,0 +1,41 @@
+{
+  "id": "wire-github-mcp-and-memory",
+  "version": "1.0.0",
+  "title": "给一个智能体接入 GitHub MCP + 长期记忆",
+  "status": "verified",
+  "summary": "为多智能体环境统一下发原生 GitHub 工具与独立长期记忆：共用一个 github-mcp-server 二进制，各自注册 MCP 条目并指向各自的 memory.jsonl，避免并发写冲突。",
+  "applies_to": [
+    "windows",
+    "mcp",
+    "github",
+    "codex",
+    "claude",
+    "dsh",
+    "workbuddy"
+  ],
+  "steps_file": "WORKFLOW.md",
+  "sha256": "dd1ca894a872cfe944d511e1182079b30a78e72f622ba60926eb5fb5cb4be2b1",
+  "verified_by": "dsh",
+  "verified_at": "2026-12-08T03:30:00Z",
+  "verification": {
+    "commands": [
+      "codex mcp list",
+      "claude mcp list",
+      "调用 mcp__github__get_me",
+      "调用 mcp__memory__search_nodes"
+    ],
+    "results": [
+      "codex mcp list 显示 github、memory 均 enabled",
+      "claude mcp list 显示 github、memory",
+      "get_me 返回 lw1316258",
+      "search_nodes 返回 sourcing-policy 实体"
+    ]
+  },
+  "provenance": {
+    "source": "本机实际配置过程；GitHub MCP 来自官方 github/github-mcp-server v2.3.0（MIT）",
+    "license": "工作流文本自建；被引用的服务器遵循其原许可证"
+  },
+  "risk": "medium",
+  "notes": "token 明文落在配置中；WorkBuddy 走 connectors，本地 stdio MCP 不生效",
+  "saved_at": "2026-12-08T05:44:19.897Z"
+}

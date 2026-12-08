@@ -1,0 +1,8 @@
+- insert:
+    - id: device-bridge
+      name: '@local/dsh-device-bridge'
+      config:
+        enabled: true
+        adbPath: 'C:\Users\ttkll\.dsh\devices\platform-tools\adb.exe'
+        scrcpyPath: 'C:\Users\ttkll\.dsh\devices\scrcpy\scrcpy.exe'
+        actionTimeoutMs: 30000

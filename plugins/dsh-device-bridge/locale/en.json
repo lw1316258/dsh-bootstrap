@@ -1,0 +1,7 @@
+﻿{
+  "meta": {
+    "title": "Android device bridge",
+    "description": "Control Android phones over ADB: list devices, screenshot, tap, swipe, type, key events, shell, and scrcpy mirroring.",
+    "detail": "docs/DETAIL.md"
+  }
+}

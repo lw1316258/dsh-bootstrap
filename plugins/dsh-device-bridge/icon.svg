@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Android device bridge">
+  <rect x="20" y="4" width="24" height="56" rx="6" fill="#1f2430"/>
+  <rect x="24" y="10" width="16" height="38" rx="2" fill="#2ee6a8"/>
+  <circle cx="32" cy="54" r="3" fill="#2ee6a8"/>
+  <path d="M30 26l-4 4 4 4" fill="none" stroke="#1f2430" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="37" cy="30" r="2.2" fill="#1f2430"/>
+</svg>

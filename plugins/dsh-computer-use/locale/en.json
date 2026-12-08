@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Computer use",
+    "description": "Screenshot the screen and control the mouse, keyboard, and windows on Windows. Adds computer_* tools such as screenshot, click, type, and focus.",
+    "detail": "docs/DETAIL.md"
+  }
+}

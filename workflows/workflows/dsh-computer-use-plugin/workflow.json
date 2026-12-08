@@ -1,0 +1,37 @@
+{
+  "id": "dsh-computer-use-plugin",
+  "version": "1.0.0",
+  "title": "给 DSH 做一个 computer-use 插件",
+  "status": "verified",
+  "summary": "在 workspace 里写本地 DSH bundle，用 PowerShell + P/Invoke 实现截屏、鼠标、键盘、窗口操作，经 plugin_manager 安装为 profile 插件；绕过 dsh-tools 依赖与 Config 导出的两个坑。",
+  "applies_to": [
+    "windows",
+    "dsh-plugin",
+    "computer-use"
+  ],
+  "steps_file": "WORKFLOW.md",
+  "sha256": "734fef3874cc559dfa26fd412ff49fbaa7e5fa76f52a0f7f61898ffbef08278f",
+  "verified_by": "dsh",
+  "verified_at": "2026-12-08T07:48:36Z",
+  "verification": {
+    "commands": [
+      "plugin_manager install_bundle / set_bundle enabled=true",
+      "computer_screen_size",
+      "computer_screenshot -> read_image",
+      "computer_windows"
+    ],
+    "results": [
+      "application=applied, warnings=[]",
+      "返回 {width:1440,height:900}",
+      "PNG 1440x900 / 46KB，画面为当前 DSH 窗口",
+      "列出 5 个可见窗口"
+    ]
+  },
+  "provenance": {
+    "source": "本次实际开发与安装过程；DSH 插件 API 依据安装包内 dsh-doc 参考文档",
+    "license": "插件代码自建，可自由复用"
+  },
+  "risk": "medium",
+  "notes": "真实控制键鼠，误操作会影响桌面；只覆盖主屏",
+  "saved_at": "2026-12-08T07:48:36.982Z"
+}
